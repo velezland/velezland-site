@@ -254,3 +254,7 @@ pre {
     font-weight: normal !important;
 }
 
+.aligned-lines span {
+    display: block;
+    text-indent: 1.5em;
+}
