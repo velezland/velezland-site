@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://velezland.ru/sitemap.xml
+Sitemap: https://velezland.online/sitemap-online.xml
